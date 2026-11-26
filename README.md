@@ -1,96 +1,47 @@
-<div align="center">
+<a href="https://portfolio.shahjan.online"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Shahjan. Final-year CSE student building agentic AI and RAG products, in public."></picture></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0d1117&height=180&section=header&text=Mohd%20Shahjan%20Ali&fontSize=38&fontColor=FFA500&animation=fadeIn&fontAlignY=40&desc=AI%20Application%20Engineer%20·%20RAG%20Systems%20·%20Backend&descAlignY=62&descSize=16&descColor=FFC966"/>
+<p align="center">
+<a href="https://www.linkedin.com/in/shahjan-alii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-li-dark.svg"><img src="assets/badge-li-light.svg" height="44" alt="LinkedIn shahjan-alii"></picture></a>
+<a href="https://portfolio.shahjan.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" height="44" alt="Portfolio portfolio.shahjan.online"></picture></a>
+<a href="https://leetcode.com/u/Shahjan_Ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-leetcode-dark.svg"><img src="assets/badge-leetcode-light.svg" height="44" alt="LeetCode Shahjan_Ali"></picture></a>
+<a href="https://github.com/Shahjan00"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-gh-dark.svg"><img src="assets/badge-gh-light.svg" height="44" alt="GitHub Shahjan00"></picture></a>
+</p>
 
-<br/>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 299 contributions in the last year, a 1-day current streak, since 1 Jan 2025, longest streak 5 days, 300 contributions since 2025, 30 public repos, 2 followers."></picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=1200&color=FFA500&center=true&vCenter=true&width=680&lines=Building+RAG+pipelines+that+ship+to+production;Django+%2B+LangChain+%2B+FAISS+%2F+ChromaDB+%2B+OpenAI;B.Tech+CSE+%E2%80%94+7th+Sem+%2C+Parul+University" alt="typing"/>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="249 contributions in the last 6 months"></picture>
 
-</div>
+<details><summary>Last 12 months: 299 contributions</summary>
 
-<br/>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="299 contributions in the last 12 months"></picture>
 
-> Self-taught through official docs. 150+ LeetCode problems. Currently chasing the gap between "backend dev" and "ML engineer" — and building things that live in that gap.
+</details>
 
-<br/>
+<details><summary>2026: 299 contributions</summary>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="299 contributions in 2026"></picture>
 
-[![Gmail](https://img.shields.io/badge/Shahjanali0022%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=FFA500)](mailto:Shahjanali0022@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/shahjan--ali-0d1117?style=for-the-badge&logo=linkedin&logoColor=FFA500)](https://linkedin.com/in/shahjan-ali-5789ab27a)
-[![LeetCode](https://img.shields.io/badge/Shahjan00-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA500)](https://leetcode.com/u/Shahjan00/)
-[![GitHub](https://img.shields.io/badge/Shahjan00-0d1117?style=for-the-badge&logo=github&logoColor=FFA500)](https://github.com/Shahjan00)
+</details>
 
-<br/>
+<details><summary>2025: 1 contribution</summary>
 
-<sub>📍 Vadodara, Gujarat &nbsp;·&nbsp; open to AI Engineer / Backend / Founding Engineer roles</sub>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="1 contribution in 2025"></picture>
 
-</div>
+</details>
 
-<br/>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="199 contributions in the last 30 days"></picture>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: shahjan final-year CSE student, Parul University, Vadodara. I build agentic AI and RAG products, and ship them in public. Now: Backend Developer Intern at Accesco · micro1 certified · new project with evals built in from day one. Looking for a full-time AI/backend role, India or remote."></picture>
 
-```
-$ whoami
-```
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-ship-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-ship-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-ship-dark.svg"><img src="assets/label-ship-light.svg" width="100%" alt="What I ship"></picture>
 
-</div>
+<p align="center">
+<a href="https://github.com/Shahjan00/Zuno-studio"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-zuno-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-zuno-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-zuno-dark.svg"><img src="assets/app-zuno-light.svg" width="49%" alt="Zuno: Describe a website, get a working site."></picture></a>
+<a href="https://github.com/Shahjan00/RAG-Bot"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-ragbot-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-ragbot-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-ragbot-dark.svg"><img src="assets/app-ragbot-light.svg" width="49%" alt="RAGBot: Multi-tenant B2B RAG SaaS for support docs."></picture></a>
+<a href="https://github.com/Shahjan00/CineMatch"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-cinematch-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-cinematch-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-cinematch-dark.svg"><img src="assets/app-cinematch-light.svg" width="49%" alt="CineMatch: Semantic movie recommender, 45,000+ movies."></picture></a>
+<a href="https://github.com/Shahjan00/VerifyCOD"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-verifycod-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-verifycod-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-verifycod-dark.svg"><img src="assets/app-verifycod-light.svg" width="49%" alt="VerifyCOD: Voice AI that confirms COD orders in Hinglish."></picture></a>
+</p>
 
-```yaml
-name     :  Shahjan Ali
-degree   :  B.Tech Computer Science — 7th Semester
-location :  Vadodara, Gujarat, India
-role     :  AI Application Engineer
-leetcode :  150+ problems solved
-```
+<p align="center"><sub>more ships: <a href="https://github.com/Shahjan00/TableFlow">TableFlow</a> · <a href="https://github.com/Shahjan00/Open-Book">Open-Book</a> · <a href="https://github.com/Shahjan00/Support-agent">Support-agent</a> · <a href="https://github.com/Shahjan00/Ai-Classes">Ai-Classes</a></sub></p>
 
-<br/>
-
-### Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🍽️ [TableFlow](https://github.com/Shahjan00/TableFlow)
-**QR-Based Restaurant Ordering System** · *Aug – Sep 2025*
-
-Customers scan a table's QR code, browse the menu, and place an order — full lifecycle from `pending` → `preparing` → `served`. JWT auth with role-based access control for admins and customers, normalized PostgreSQL models via Django ORM, custom middleware for consistent structured error responses. Containerized for one-command deployment.
-
-`Django` `DRF` `PostgreSQL` `JWT` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔗 [URL Shortener](https://github.com/Shahjan00/URL-shortener)
-**Django URL Shortener** · *in progress*
-
-A Django-based link shortener — generates and resolves short URLs through a clean web interface. Built to explore Django's request/response cycle, routing, and persistence layer outside of the RAG/SaaS stack.
-
-`Django` `Python` `HTML/CSS`
-
-<sub>🚧 actively being built — details will update soon</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-### Stack
-
-<div align="center">
-
-`Python` `JavaScript` `SQL` &nbsp;·&nbsp; `Django` `DRF` `FastAPI` `LangChain` &nbsp;·&nbsp; `FAISS` `ChromaDB` `OpenAI API` `HuggingFace` &nbsp;·&nbsp; `PostgreSQL` `MySQL` `MongoDB` &nbsp;·&nbsp; `Docker` `Celery` `Redis` `Git`
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahjan00&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=FFA500&text_color=FFC966&langs_count=6" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api?username=Shahjan00&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=FFA500&text_color=FFC966&icon_color=FFA500&hide=stars,prs" height="165"/>
-</div>
-
-<br/>
+<p align="center"><sub>Drawn in the Shahjan design system · numbers redrawn every night by a GitHub Action · <a href="https://portfolio.shahjan.online">portfolio.shahjan.online</a></sub></p>
