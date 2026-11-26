@@ -1,0 +1,226 @@
+{
+ "fetched": "2026-11-26",
+ "good": {
+  "repos": "2026-11-26"
+ },
+ "sources": {
+  "repos": {
+   "public_repos": 29,
+   "stars": 0,
+   "downloads": 0,
+   "repos": {
+    "AI-Application-Roadmap": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "Ai-Classes": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "CineMatch": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "ML + NLP powered movie recommendation system using content-based filtering, TF-IDF, and cosine similarity to deliver personalized movie recommendations.",
+     "language": "Jupyter Notebook"
+    },
+    "Dental-Assisrant": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "Django-Blog": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "DocuMind": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "langgraph-chatbot": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "langgraph-learning": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Jupyter Notebook"
+    },
+    "machine-health-agent": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "Mini-ERP-CRM": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "TypeScript"
+    },
+    "minor-clg-project": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "TypeScript"
+    },
+    "my-portfolio": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "Node_task-management": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "A secure, data-driven RESTful API for task management with authentication and dual database integration (PostgreSQL for users, MongoDB for tasks).",
+     "language": "JavaScript"
+    },
+    "Open-Bank": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "A Bank Transaction System built with Node.js, Express, and MongoDB for secure account and transaction management.",
+     "language": "JavaScript"
+    },
+    "Open-Book": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "AI-powered full-stack book intelligence platform using a RAG pipeline. Scrapes and stores book data, generates embeddings, and enables context-aware Q&A via LLMs. Built with Django REST, React, MySQL, and vector DBs, showcasing backend, AI integration, and scalable system design.",
+     "language": "Python"
+    },
+    "Queue-Management": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "RAG-Bot": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "Shahjan00": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "shoes": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "just testing a shoes website",
+     "language": "HTML"
+    },
+    "Support-agent": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "AI customer support agent for AmazonHelp that classifies customer intents, retrieves historically similar support interactions, drafts grounded responses, and decides when to escalate to a human. Includes reproducible evaluation, golden-set benchmarking, and RAG baselines.",
+     "language": "Python"
+    },
+    "TableFlow": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Multi-tenant QR-based restaurant ordering system built with Django, allowing customers to scan table QR codes, browse menus, and place orders seamlessly.",
+     "language": "JavaScript"
+    },
+    "TeddyPups-Clone": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "TodoApp": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "A full-stack Todo web application built with Django featuring user authentication, task CRUD operations, filtering, and search. Created as part of my backend development portfolio.",
+     "language": "Python"
+    },
+    "track": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "URL-shortener": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Django project for URL shortener website ",
+     "language": "CSS"
+    },
+    "VerifyCOD": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "Voice_Ai_Doctor_appointments": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "Youtube-chatbot": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "YouTube RAG Chatbot | Ask questions and get summaries from YouTube videos using LangChain and RAG.",
+     "language": "Python"
+    },
+    "Zuno-studio": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "AI-powered website builder that transforms simple prompts into beautiful, responsive websites.",
+     "language": "Python"
+    }
+   }
+  }
+ },
+ "years": {
+  "2025": {
+   "total": 1,
+   "days": {
+    "2025-01-01": 1
+   }
+  }
+ }
+}
